@@ -1,0 +1,12 @@
+[project]
+name = "its-live"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "icechunk>=2.0.6",
+    "jupyterlab-vim>=4.1.4",
+    "matplotlib>=3.11.0",
+    "virtualizarr[hdf]>=2.6.2",
+]
